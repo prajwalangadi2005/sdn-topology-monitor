@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDN Topology Dashboard</title>
+    <meta name="description" content="Real-time web dashboard for Ryu SDN topology change detector.">
+    
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Styling -->
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header glass-panel">
+            <div class="header-content">
+                <h1>SDN Topology Monitor</h1>
+                <div class="status-indicator">
+                    <span class="status-dot pulsing"></span>
+                    <span class="status-text">Live Syncing</span>
+                </div>
+            </div>
+            <div class="stats-row">
+                <div class="stat-box">
+                    <span class="stat-label">Total Events</span>
+                    <span class="stat-value" id="stat-events">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Active Switches</span>
+                    <span class="stat-value" id="stat-switches">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Active Links</span>
+                    <span class="stat-value" id="stat-links">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Topology Visualizer -->
+            <section class="topology-section glass-panel">
+                <h2>Network Map</h2>
+                <div class="topology-canvas-container" id="canvas-container">
+                    <!-- SVG will be dynamically generated here by JS -->
+                    <svg id="topology-svg" width="100%" height="100%"></svg>
+                </div>
+                <div class="legend">
+                    <div class="legend-item"><span class="legend-color switch-color"></span>Switch (OVS)</div>
+                    <div class="legend-item"><span class="legend-color link-up"></span>Link UP</div>
+                    <div class="legend-item"><span class="legend-color link-down"></span>Link DOWN</div>
+                </div>
+            </section>
+
+            <!-- Live Event Feed -->
+            <section class="event-feed-section glass-panel">
+                <h2>Event Stream</h2>
+                <div class="events-container" id="events-container">
+                    <!-- Events injected by JS -->
+                    <div class="placeholder-text">Waiting for events...</div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Logic -->
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+{"dpid": 1, "port_count": 3, "ports": [1, 2, 3], "event_no": 1, "timestamp": "2026-04-16 13:00:10", "event": "SWITCH_JOINED"}
+{"dpid": 2, "port_count": 3, "ports": [1, 2, 3], "event_no": 2, "timestamp": "2026-04-16 13:00:10", "event": "SWITCH_JOINED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 3, "timestamp": "2026-04-16 13:00:10", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 4, "timestamp": "2026-04-16 13:00:10", "event": "LINK_ADDED"}
+{"dpid": 3, "port_count": 3, "ports": [1, 2, 3], "event_no": 5, "timestamp": "2026-04-16 13:00:10", "event": "SWITCH_JOINED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 6, "timestamp": "2026-04-16 13:00:10", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 7, "timestamp": "2026-04-16 13:00:10", "event": "LINK_ADDED"}
+{"dpid": 4, "port_count": 3, "ports": [1, 2, 3], "event_no": 8, "timestamp": "2026-04-16 13:00:11", "event": "SWITCH_JOINED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 9, "timestamp": "2026-04-16 13:00:11", "event": "LINK_ADDED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 10, "timestamp": "2026-04-16 13:00:11", "event": "LINK_ADDED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 11, "timestamp": "2026-04-16 13:00:11", "event": "LINK_ADDED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 12, "timestamp": "2026-04-16 13:00:11", "event": "LINK_ADDED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "32:4a:b7:40:de:17", "event_no": 13, "timestamp": "2026-04-16 13:00:58", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "DOWN", "hw_addr": "32:4a:b7:40:de:17", "event_no": 14, "timestamp": "2026-04-16 13:00:58", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 15, "timestamp": "2026-04-16 13:00:58", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "DOWN", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 16, "timestamp": "2026-04-16 13:00:58", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "DOWN", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 17, "timestamp": "2026-04-16 13:00:58", "event": "PORT_MODIFIED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 18, "timestamp": "2026-04-16 13:00:58", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 19, "timestamp": "2026-04-16 13:00:59", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "42:ff:ac:7e:45:e7", "event_no": 20, "timestamp": "2026-04-16 13:01:15", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "ba:d8:2b:89:b6:54", "event_no": 21, "timestamp": "2026-04-16 13:01:16", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "DOWN", "hw_addr": "ba:d8:2b:89:b6:54", "event_no": 22, "timestamp": "2026-04-16 13:01:16", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "DOWN", "hw_addr": "ba:d8:2b:89:b6:54", "event_no": 23, "timestamp": "2026-04-16 13:01:16", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "DOWN", "hw_addr": "42:ff:ac:7e:45:e7", "event_no": 24, "timestamp": "2026-04-16 13:01:16", "event": "PORT_MODIFIED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 25, "timestamp": "2026-04-16 13:01:16", "event": "LINK_DELETED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 26, "timestamp": "2026-04-16 13:01:16", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "DOWN", "hw_addr": "32:4a:b7:40:de:17", "event_no": 27, "timestamp": "2026-04-16 13:03:32", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 28, "timestamp": "2026-04-16 13:03:32", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "32:4a:b7:40:de:17", "event_no": 29, "timestamp": "2026-04-16 13:03:32", "event": "PORT_MODIFIED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 30, "timestamp": "2026-04-16 13:03:33", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 31, "timestamp": "2026-04-16 13:03:33", "event": "LINK_ADDED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "DOWN", "hw_addr": "42:ff:ac:7e:45:e7", "event_no": 32, "timestamp": "2026-04-16 13:03:39", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "42:ff:ac:7e:45:e7", "event_no": 33, "timestamp": "2026-04-16 13:03:39", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "ba:d8:2b:89:b6:54", "event_no": 34, "timestamp": "2026-04-16 13:03:39", "event": "PORT_MODIFIED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 35, "timestamp": "2026-04-16 13:03:40", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 36, "timestamp": "2026-04-16 13:03:40", "event": "LINK_ADDED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "c2:be:8b:13:33:38", "event_no": 37, "timestamp": "2026-04-16 13:03:47", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "c2:be:8b:13:33:38", "event_no": 38, "timestamp": "2026-04-16 13:03:48", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 1, "port_name": "s2-eth1", "port_state": "UP", "hw_addr": "92:d0:f5:21:b6:0d", "event_no": 39, "timestamp": "2026-04-16 13:03:48", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 1, "port_name": "s2-eth1", "port_state": "UP", "hw_addr": "92:d0:f5:21:b6:0d", "event_no": 40, "timestamp": "2026-04-16 13:03:48", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 1, "port_name": "s3-eth1", "port_state": "UP", "hw_addr": "1a:6b:ca:c0:9e:2e", "event_no": 41, "timestamp": "2026-04-16 13:03:49", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 1, "port_name": "s3-eth1", "port_state": "UP", "hw_addr": "1a:6b:ca:c0:9e:2e", "event_no": 42, "timestamp": "2026-04-16 13:03:49", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 1, "port_name": "s4-eth1", "port_state": "UP", "hw_addr": "0e:69:29:36:4b:d3", "event_no": 43, "timestamp": "2026-04-16 13:03:49", "event": "PORT_DELETED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "42:ff:ac:7e:45:e7", "event_no": 44, "timestamp": "2026-04-16 13:03:49", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 2, "port_name": "s4-eth2", "port_state": "UP", "hw_addr": "4a:4e:a4:1d:3b:02", "event_no": 45, "timestamp": "2026-04-16 13:03:49", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "ba:d8:2b:89:b6:54", "event_no": 46, "timestamp": "2026-04-16 13:03:50", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 3, "port_name": "s2-eth3", "port_state": "UP", "hw_addr": "a6:3f:b5:5d:2b:3a", "event_no": 47, "timestamp": "2026-04-16 13:03:50", "event": "PORT_DELETED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 48, "timestamp": "2026-04-16 13:03:50", "event": "LINK_DELETED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 49, "timestamp": "2026-04-16 13:03:50", "event": "LINK_DELETED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 50, "timestamp": "2026-04-16 13:03:50", "event": "LINK_DELETED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 51, "timestamp": "2026-04-16 13:03:51", "event": "LINK_DELETED"}
+{"dpid": 4, "port_no": 3, "port_name": "s4-eth3", "port_state": "UP", "hw_addr": "aa:c1:81:b4:13:d5", "event_no": 52, "timestamp": "2026-04-16 13:03:51", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 2, "port_name": "s3-eth2", "port_state": "UP", "hw_addr": "be:03:dc:3c:39:e8", "event_no": 53, "timestamp": "2026-04-16 13:03:51", "event": "PORT_DELETED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 54, "timestamp": "2026-04-16 13:03:51", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 55, "timestamp": "2026-04-16 13:03:51", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "32:4a:b7:40:de:17", "event_no": 56, "timestamp": "2026-04-16 13:03:51", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "32:4a:b7:40:de:17", "event_no": 57, "timestamp": "2026-04-16 13:03:51", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 58, "timestamp": "2026-04-16 13:03:51", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "06:2b:0b:85:01:0e", "event_no": 59, "timestamp": "2026-04-16 13:03:51", "event": "PORT_DELETED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 60, "timestamp": "2026-04-16 13:03:52", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 61, "timestamp": "2026-04-16 13:03:52", "event": "LINK_DELETED"}
+{"dpid": 4, "stale_links_removed": 0, "event_no": 62, "timestamp": "2026-04-16 13:03:52", "event": "SWITCH_LEFT"}
+{"dpid": 1, "stale_links_removed": 0, "event_no": 63, "timestamp": "2026-04-16 13:03:52", "event": "SWITCH_LEFT"}
+{"dpid": 3, "stale_links_removed": 0, "event_no": 64, "timestamp": "2026-04-16 13:03:52", "event": "SWITCH_LEFT"}
+{"dpid": 2, "stale_links_removed": 0, "event_no": 65, "timestamp": "2026-04-16 13:03:52", "event": "SWITCH_LEFT"}
+{"dpid": 1, "port_count": 3, "ports": [1, 2, 3], "event_no": 1, "timestamp": "2026-04-17 11:31:43", "event": "SWITCH_JOINED"}
+{"dpid": 2, "port_count": 3, "ports": [1, 2, 3], "event_no": 2, "timestamp": "2026-04-17 11:31:43", "event": "SWITCH_JOINED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 3, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 4, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"dpid": 3, "port_count": 3, "ports": [1, 2, 3], "event_no": 5, "timestamp": "2026-04-17 11:31:43", "event": "SWITCH_JOINED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 6, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 7, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"dpid": 4, "port_count": 3, "ports": [1, 2, 3], "event_no": 8, "timestamp": "2026-04-17 11:31:43", "event": "SWITCH_JOINED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 9, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 10, "timestamp": "2026-04-17 11:31:43", "event": "LINK_ADDED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 11, "timestamp": "2026-04-17 11:31:44", "event": "LINK_ADDED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 12, "timestamp": "2026-04-17 11:31:44", "event": "LINK_ADDED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "1a:d2:ea:29:d3:8f", "event_no": 13, "timestamp": "2026-04-17 11:33:45", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "DOWN", "hw_addr": "1a:d2:ea:29:d3:8f", "event_no": 14, "timestamp": "2026-04-17 11:33:45", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "ca:33:9c:c0:c3:7f", "event_no": 15, "timestamp": "2026-04-17 11:33:45", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "DOWN", "hw_addr": "ca:33:9c:c0:c3:7f", "event_no": 16, "timestamp": "2026-04-17 11:33:45", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "DOWN", "hw_addr": "ca:33:9c:c0:c3:7f", "event_no": 17, "timestamp": "2026-04-17 11:33:45", "event": "PORT_MODIFIED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 18, "timestamp": "2026-04-17 11:33:45", "event": "LINK_DELETED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 19, "timestamp": "2026-04-17 11:33:45", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "86:34:e4:e8:10:68", "event_no": 20, "timestamp": "2026-04-17 11:34:02", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "DOWN", "hw_addr": "86:34:e4:e8:10:68", "event_no": 21, "timestamp": "2026-04-17 11:34:03", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "b6:49:e9:35:dd:53", "event_no": 22, "timestamp": "2026-04-17 11:34:03", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "DOWN", "hw_addr": "b6:49:e9:35:dd:53", "event_no": 23, "timestamp": "2026-04-17 11:34:03", "event": "PORT_MODIFIED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 24, "timestamp": "2026-04-17 11:34:03", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 25, "timestamp": "2026-04-17 11:34:03", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "7e:39:a9:55:e9:02", "event_no": 26, "timestamp": "2026-04-17 11:40:00", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "7e:39:a9:55:e9:02", "event_no": 27, "timestamp": "2026-04-17 11:40:00", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 1, "port_name": "s3-eth1", "port_state": "UP", "hw_addr": "82:ec:45:35:5f:78", "event_no": 28, "timestamp": "2026-04-17 11:40:00", "event": "PORT_MODIFIED"}
+{"dpid": 3, "port_no": 1, "port_name": "s3-eth1", "port_state": "UP", "hw_addr": "82:ec:45:35:5f:78", "event_no": 29, "timestamp": "2026-04-17 11:40:00", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 1, "port_name": "s2-eth1", "port_state": "UP", "hw_addr": "ce:cf:95:cd:50:fa", "event_no": 30, "timestamp": "2026-04-17 11:40:00", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 1, "port_name": "s4-eth1", "port_state": "UP", "hw_addr": "2e:46:50:61:87:05", "event_no": 31, "timestamp": "2026-04-17 11:40:01", "event": "PORT_DELETED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "DOWN", "hw_addr": "1a:d2:ea:29:d3:8f", "event_no": 32, "timestamp": "2026-04-17 11:40:01", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "DOWN", "hw_addr": "ca:33:9c:c0:c3:7f", "event_no": 33, "timestamp": "2026-04-17 11:40:01", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 3, "port_name": "s2-eth3", "port_state": "UP", "hw_addr": "de:e5:84:0e:11:c7", "event_no": 34, "timestamp": "2026-04-17 11:40:01", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 3, "port_name": "s4-eth3", "port_state": "UP", "hw_addr": "02:3c:ef:a9:0a:ec", "event_no": 35, "timestamp": "2026-04-17 11:40:01", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 2, "port_name": "s4-eth2", "port_state": "UP", "hw_addr": "5a:dd:ec:f5:d7:8d", "event_no": 36, "timestamp": "2026-04-17 11:40:02", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 2, "port_name": "s3-eth2", "port_state": "UP", "hw_addr": "ca:8e:0c:58:3f:7c", "event_no": 37, "timestamp": "2026-04-17 11:40:02", "event": "PORT_DELETED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 38, "timestamp": "2026-04-17 11:40:02", "event": "LINK_DELETED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 39, "timestamp": "2026-04-17 11:40:02", "event": "LINK_DELETED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 40, "timestamp": "2026-04-17 11:40:02", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 41, "timestamp": "2026-04-17 11:40:02", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "DOWN", "hw_addr": "86:34:e4:e8:10:68", "event_no": 42, "timestamp": "2026-04-17 11:40:02", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "DOWN", "hw_addr": "b6:49:e9:35:dd:53", "event_no": 43, "timestamp": "2026-04-17 11:40:02", "event": "PORT_DELETED"}
+{"dpid": 3, "stale_links_removed": 0, "event_no": 44, "timestamp": "2026-04-17 11:40:02", "event": "SWITCH_LEFT"}
+{"dpid": 1, "stale_links_removed": 0, "event_no": 45, "timestamp": "2026-04-17 11:40:02", "event": "SWITCH_LEFT"}
+{"dpid": 4, "stale_links_removed": 0, "event_no": 46, "timestamp": "2026-04-17 11:40:02", "event": "SWITCH_LEFT"}
+{"dpid": 2, "stale_links_removed": 0, "event_no": 47, "timestamp": "2026-04-17 11:40:02", "event": "SWITCH_LEFT"}
+{"dpid": 1, "port_count": 3, "ports": [1, 2, 3], "event_no": 48, "timestamp": "2026-04-17 11:40:09", "event": "SWITCH_JOINED"}
+{"dpid": 2, "port_count": 3, "ports": [1, 2, 3], "event_no": 49, "timestamp": "2026-04-17 11:40:09", "event": "SWITCH_JOINED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 50, "timestamp": "2026-04-17 11:40:09", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 51, "timestamp": "2026-04-17 11:40:09", "event": "LINK_ADDED"}
+{"dpid": 3, "port_count": 3, "ports": [1, 2, 3], "event_no": 52, "timestamp": "2026-04-17 11:40:09", "event": "SWITCH_JOINED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 53, "timestamp": "2026-04-17 11:40:09", "event": "LINK_ADDED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 54, "timestamp": "2026-04-17 11:40:09", "event": "LINK_ADDED"}
+{"dpid": 4, "port_count": 3, "ports": [1, 2, 3], "event_no": 55, "timestamp": "2026-04-17 11:40:10", "event": "SWITCH_JOINED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 56, "timestamp": "2026-04-17 11:40:10", "event": "LINK_ADDED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 57, "timestamp": "2026-04-17 11:40:10", "event": "LINK_ADDED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 58, "timestamp": "2026-04-17 11:40:11", "event": "LINK_ADDED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 59, "timestamp": "2026-04-17 11:40:12", "event": "LINK_ADDED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "5e:0e:32:24:74:a2", "event_no": 60, "timestamp": "2026-04-17 11:40:21", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 1, "port_name": "s1-eth1", "port_state": "UP", "hw_addr": "5e:0e:32:24:74:a2", "event_no": 61, "timestamp": "2026-04-17 11:40:22", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 1, "port_name": "s2-eth1", "port_state": "UP", "hw_addr": "1a:16:48:d7:f0:ce", "event_no": 62, "timestamp": "2026-04-17 11:40:31", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 1, "port_name": "s2-eth1", "port_state": "UP", "hw_addr": "1a:16:48:d7:f0:ce", "event_no": 63, "timestamp": "2026-04-17 11:40:31", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 1, "port_name": "s3-eth1", "port_state": "UP", "hw_addr": "5e:83:7f:dc:04:77", "event_no": 64, "timestamp": "2026-04-17 11:40:32", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 1, "port_name": "s4-eth1", "port_state": "UP", "hw_addr": "8a:b0:e5:29:31:ad", "event_no": 65, "timestamp": "2026-04-17 11:40:32", "event": "PORT_DELETED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "5a:67:8c:92:42:63", "event_no": 66, "timestamp": "2026-04-17 11:40:32", "event": "PORT_MODIFIED"}
+{"dpid": 1, "port_no": 2, "port_name": "s1-eth2", "port_state": "UP", "hw_addr": "5a:67:8c:92:42:63", "event_no": 67, "timestamp": "2026-04-17 11:40:33", "event": "PORT_DELETED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "5a:9c:4b:e8:14:5b", "event_no": 68, "timestamp": "2026-04-17 11:40:33", "event": "PORT_MODIFIED"}
+{"dpid": 2, "port_no": 2, "port_name": "s2-eth2", "port_state": "UP", "hw_addr": "5a:9c:4b:e8:14:5b", "event_no": 69, "timestamp": "2026-04-17 11:40:33", "event": "PORT_DELETED"}
+{"src_dpid": 1, "src_port": 2, "dst_dpid": 2, "dst_port": 2, "event_no": 70, "timestamp": "2026-04-17 11:40:33", "event": "LINK_DELETED"}
+{"src_dpid": 2, "src_port": 2, "dst_dpid": 1, "dst_port": 2, "event_no": 71, "timestamp": "2026-04-17 11:40:34", "event": "LINK_DELETED"}
+{"dpid": 2, "port_no": 3, "port_name": "s2-eth3", "port_state": "UP", "hw_addr": "da:0d:45:29:66:0a", "event_no": 72, "timestamp": "2026-04-17 11:40:34", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 3, "port_name": "s4-eth3", "port_state": "UP", "hw_addr": "a2:9c:ec:89:ca:e9", "event_no": 73, "timestamp": "2026-04-17 11:40:34", "event": "PORT_DELETED"}
+{"dpid": 4, "port_no": 2, "port_name": "s4-eth2", "port_state": "UP", "hw_addr": "26:9b:6e:5c:51:99", "event_no": 74, "timestamp": "2026-04-17 11:40:34", "event": "PORT_DELETED"}
+{"dpid": 3, "port_no": 2, "port_name": "s3-eth2", "port_state": "UP", "hw_addr": "8a:46:a6:62:02:36", "event_no": 75, "timestamp": "2026-04-17 11:40:35", "event": "PORT_DELETED"}
+{"src_dpid": 2, "src_port": 3, "dst_dpid": 4, "dst_port": 2, "event_no": 76, "timestamp": "2026-04-17 11:40:35", "event": "LINK_DELETED"}
+{"src_dpid": 4, "src_port": 2, "dst_dpid": 2, "dst_port": 3, "event_no": 77, "timestamp": "2026-04-17 11:40:35", "event": "LINK_DELETED"}
+{"src_dpid": 4, "src_port": 3, "dst_dpid": 3, "dst_port": 2, "event_no": 78, "timestamp": "2026-04-17 11:40:35", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 2, "dst_dpid": 4, "dst_port": 3, "event_no": 79, "timestamp": "2026-04-17 11:40:36", "event": "LINK_DELETED"}
+{"dpid": 1, "port_no": 3, "port_name": "s1-eth3", "port_state": "UP", "hw_addr": "f6:b7:00:7e:86:bb", "event_no": 80, "timestamp": "2026-04-17 11:40:36", "event": "PORT_DELETED"}
+{"src_dpid": 1, "src_port": 3, "dst_dpid": 3, "dst_port": 3, "event_no": 81, "timestamp": "2026-04-17 11:40:37", "event": "LINK_DELETED"}
+{"src_dpid": 3, "src_port": 3, "dst_dpid": 1, "dst_port": 3, "event_no": 82, "timestamp": "2026-04-17 11:40:37", "event": "LINK_DELETED"}
+{"dpid": 3, "port_no": 3, "port_name": "s3-eth3", "port_state": "UP", "hw_addr": "76:ef:5b:ea:9b:db", "event_no": 83, "timestamp": "2026-04-17 11:40:37", "event": "PORT_DELETED"}
+{"dpid": 4, "stale_links_removed": 0, "event_no": 84, "timestamp": "2026-04-17 11:40:37", "event": "SWITCH_LEFT"}
+{"dpid": 1, "stale_links_removed": 0, "event_no": 85, "timestamp": "2026-04-17 11:40:37", "event": "SWITCH_LEFT"}
+{"dpid": 3, "stale_links_removed": 0, "event_no": 86, "timestamp": "2026-04-17 11:40:37", "event": "SWITCH_LEFT"}
+{"dpid": 2, "stale_links_removed": 0, "event_no": 87, "timestamp": "2026-04-17 11:40:37", "event": "SWITCH_LEFT"}
